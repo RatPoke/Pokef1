@@ -1,0 +1,75 @@
+[
+  {
+    "id": "normal",
+    "name": "Normal Gacha",
+    "cost": 100,
+    "pools": [
+      {
+        "rarity": "legendary",
+        "rate": 0.01,
+        "pokes": [
+          "031"
+        ]
+      },
+      {
+        "rarity": "epic",
+        "rate": 0.07,
+        "pokes": [
+          "045"
+        ]
+      },
+      {
+        "rarity": "rare",
+        "rate": 0.22,
+        "pokes": [
+          "001"
+        ]
+      },
+      {
+        "rarity": "common",
+        "rate": 0.7,
+        "pokes": [
+          "002",
+          "003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "event",
+    "name": "Event Gacha",
+    "cost": 200,
+    "pools": [
+      {
+        "rarity": "legendary",
+        "rate": 0.03,
+        "pokes": [
+          "031",
+          "045"
+        ]
+      },
+      {
+        "rarity": "epic",
+        "rate": 0.1,
+        "pokes": [
+          "045"
+        ]
+      },
+      {
+        "rarity": "rare",
+        "rate": 0.27,
+        "pokes": [
+          "001"
+        ]
+      },
+      {
+        "rarity": "common",
+        "rate": 0.6,
+        "pokes": [
+          "002",
+          "003"
+        ]
+      }
+    ]
+  }
+]

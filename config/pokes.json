@@ -1,0 +1,37 @@
+[
+  {
+    "id": "001",
+    "name": "Flarin",
+    "rarity": "rare",
+    "icon": "/placeholder.png",
+    "desc": "Criatura de fogo."
+  },
+  {
+    "id": "002",
+    "name": "Aquill",
+    "rarity": "common",
+    "icon": "/placeholder.png",
+    "desc": "Criatura de água."
+  },
+  {
+    "id": "003",
+    "name": "Terron",
+    "rarity": "common",
+    "icon": "/placeholder.png",
+    "desc": "Criatura de terra."
+  },
+  {
+    "id": "031",
+    "name": "Noctowl",
+    "rarity": "legendary",
+    "icon": "/placeholder.png",
+    "desc": "Lendária da noite."
+  },
+  {
+    "id": "045",
+    "name": "Glimber",
+    "rarity": "epic",
+    "icon": "/placeholder.png",
+    "desc": "Misteriosa."
+  }
+]
