@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Pikachu",
+    "sprite": "/sprites/pikachu.png",
+    "rarity": "common"
+  },
+  {
+    "id": 2,
+    "name": "Charmander",
+    "sprite": "/sprites/charmander.png",
+    "rarity": "rare"
+  },
+  {
+    "id": 3,
+    "name": "Bulbasaur",
+    "sprite": "/sprites/bulbasaur.png",
+    "rarity": "rare"
+  },
+  {
+    "id": 4,
+    "name": "Mew",
+    "sprite": "/sprites/mew.png",
+    "rarity": "legendary"
+  },
+  {
+    "id": 5,
+    "name": "Gengar",
+    "sprite": "/sprites/gengar.png",
+    "rarity": "epic"
+  }
+]

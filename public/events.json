@@ -1,0 +1,88 @@
+[
+  {
+    "id": "standard",
+    "name": "Standard",
+    "start": "2000-01-01T00:00:00Z",
+    "end": "2099-12-31T23:59:59Z",
+    "pools": [
+      {
+        "rarity": "legendary",
+        "weight": 1,
+        "ids": [
+          1001
+        ]
+      },
+      {
+        "rarity": "epic",
+        "weight": 6,
+        "ids": [
+          501,
+          502,
+          503
+        ]
+      },
+      {
+        "rarity": "rare",
+        "weight": 30,
+        "ids": [
+          101,
+          102,
+          103
+        ]
+      },
+      {
+        "rarity": "common",
+        "weight": 100,
+        "ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": "example_event",
+    "name": "Evento Exemplo",
+    "start": "2025-10-01T00:00:00Z",
+    "end": "2025-10-31T23:59:59Z",
+    "pools": [
+      {
+        "rarity": "legendary",
+        "weight": 1,
+        "ids": [
+          9001
+        ]
+      },
+      {
+        "rarity": "epic",
+        "weight": 8,
+        "ids": [
+          801,
+          802
+        ]
+      },
+      {
+        "rarity": "rare",
+        "weight": 25,
+        "ids": [
+          701,
+          702,
+          703
+        ]
+      },
+      {
+        "rarity": "common",
+        "weight": 80,
+        "ids": [
+          601,
+          602,
+          603,
+          604
+        ]
+      }
+    ]
+  }
+]
